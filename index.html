@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYAN PROTOGEN | Expression Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CYAN PROTOGEN</h1>
+    <p>EXPRESSION CONTROL SYSTEM</p>
+  </header>
+
+  <main>
+    <section class="character-panel">
+      <div class="character">
+        <img src="character.webp" alt="Protogen">
+        <svg class="expression" viewBox="0 0 864 1536" aria-hidden="true">
+          <g id="eyes"></g>
+          <g id="mouth"></g>
+          <g id="extras"></g>
+        </svg>
+      </div>
+      <div class="status">
+        <span>SYSTEM ONLINE</span>
+        <span id="status">EMOTION: HAPPY</span>
+      </div>
+    </section>
+
+    <section class="control-panel">
+      <h2>EXPRESSION SELECT</h2>
+      <div class="buttons">
+        <button data-face="happy">😊 笑顔</button>
+        <button data-face="grin">😁 満面の笑み</button>
+        <button data-face="wink">😉 ウインク</button>
+        <button data-face="shy">☺️ 照れ</button>
+        <button data-face="sad">😢 悲しい</button>
+        <button data-face="angry">😠 怒り</button>
+        <button data-face="surprised">😮 驚き</button>
+        <button data-face="sleepy">😴 眠い</button>
+        <button data-face="love">😍 ハート</button>
+        <button data-face="confused">🤔 困惑</button>
+        <button data-face="smirk">😏 ドヤ顔</button>
+        <button data-face="neutral">😐 通常</button>
+      </div>
+      <div class="description">
+        <h3 id="face-name">HAPPY</h3>
+        <p id="face-description">明るく親しみやすい笑顔</p>
+      </div>
+      <button id="random" class="special">RANDOM EXPRESSION</button>
+      <button id="reset" class="special">RESET</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
